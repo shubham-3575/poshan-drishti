@@ -3,7 +3,8 @@ import { Platform } from 'react-native';
 // Dynamically select the correct API URL based on how you are running the app
 const getApiUrl = () => {
   if (Platform.OS === 'web') {
-    return 'http://127.0.0.1:8000/api'; // Web always uses localhost
+    // Use the live Render backend for the Web App (QR Code version)
+    return 'https://poshan-drishti-backend.onrender.com/api'; 
   }
   
   // For Android Emulators, 10.0.2.2 is the special alias to your laptop's localhost
